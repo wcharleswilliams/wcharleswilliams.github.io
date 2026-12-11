@@ -1,9 +1,9 @@
 // === STUDENT SETTINGS ===
 // You can change these colors:
 const THEME = {
-  upperBackground: "midnightblue",
-  ground: "slategrey",
-  lowerBackground: "darkgreen",
+  upperBackground: "#0f1c3d",
+  ground: "#474747",
+  lowerBackground: "#261a1a",
 };
 
 // These control the ground position and height:

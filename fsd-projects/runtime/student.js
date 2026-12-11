@@ -14,6 +14,14 @@ for(i = 0; i < scenery.lamp.instances.length; i++){
     lampInstance.x = scenery.lamp.loopWidth;
   }
 }
+for (var i = 0; i < scenery.ground.instances.length; i++) {
+   var groundInstance = scenery.ground.instances[i];
+   groundInstance.x -= currentLevel.speed;
+
+   if (groundInstance.x + groundInstance.width <= 0) {
+ 	groundInstance.x += groundInstance.width * 2;
+   }
+ }
 
 }
 
