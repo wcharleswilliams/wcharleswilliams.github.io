@@ -5,7 +5,7 @@ const LEVELS = [
     name: "Level 1",
     speed: 4,
     gameObjects: [
-      { type: "obstacle", kind: "spikes", x: 500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 600, y: groundY },
       { type: "obstacle", kind: "spikes", x: 1000, y: groundY },
       { type: "obstacle", kind: "spikes", x: 1500, y: groundY },
       { type: "obstacle", kind: "spikes", x: 1900, y: groundY },
