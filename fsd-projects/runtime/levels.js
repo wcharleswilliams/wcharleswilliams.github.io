@@ -43,7 +43,7 @@ const LEVELS = [
     gameObjects: [
       { type: "obstacle", kind: "spikes", x: 2100, y: 210 },
       { type: "enemy", kind: "bug", x: 800, y: 150 },
-       { type: "enemy", kind: "bug", x: 1300, y: 260 },
+       { type: "enemy", kind: "enemy2", x: 1300, y: 260 },
          { type: "enemy", kind: "bug", x: 1600, y: groundY },
       { type: "powerup", kind: "healthUp", x:2300, y: groundY - 50 },
       {
@@ -89,7 +89,7 @@ const LEVELS = [
     speed: 5,
     gameObjects: [
       { type: "enemy", kind: "bug", x: 500, y: 250 },
-      { type: "enemy", kind: "bug", x: 1300, y: 230 },
+      { type: "enemy", kind: "enemy2", x: 1300, y: 230 },
       { type: "powerup", kind: "healthUp", x: 1000, y: groundY - 200 },
       {
         type: "platform",
@@ -171,6 +171,25 @@ const DEFAULT_VALUES = {
   enemy: {
     bug: {
       imageUrl: "images/interactable/bug.png",
+      width: 75,
+      height: 75,
+      hitWidth: 75,
+      hitHeight: 75,
+      speedX: 0,
+      speedY: 0,
+      minY: 0,
+      maxY: groundY - 75,
+      contactHealthChange: -30,
+      contactScoreChange: 0,
+      projectileHealthChange: 0,
+      projectileScoreChange: 50,
+      hp: 1,
+      collect: false,
+    },
+  },
+   enemy: {
+    enemy2: {
+      imageUrl: "images/interactable/pyramid.png",
       width: 75,
       height: 75,
       hitWidth: 75,
