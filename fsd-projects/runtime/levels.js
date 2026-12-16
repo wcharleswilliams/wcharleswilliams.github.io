@@ -170,7 +170,7 @@ const DEFAULT_VALUES = {
   },
   enemy: {
     bug: {
-      imageUrl: "images/interactable/bug.png",
+      imageUrl: "images/interactable/enemy.png",
       width: 75,
       height: 75,
       hitWidth: 75,
@@ -187,25 +187,7 @@ const DEFAULT_VALUES = {
       collect: false,
     },
   },
-   enemy: {
-    enemy2: {
-      imageUrl: "images/interactable/pyramid.png",
-      width: 75,
-      height: 75,
-      hitWidth: 75,
-      hitHeight: 75,
-      speedX: 0,
-      speedY: 0,
-      minY: 0,
-      maxY: groundY - 75,
-      contactHealthChange: -30,
-      contactScoreChange: 0,
-      projectileHealthChange: 0,
-      projectileScoreChange: 50,
-      hp: 1,
-      collect: false,
-    },
-  },
+   
   powerup: {
     healthUp: {
       imageUrl: "images/interactable/health-up.png",
@@ -242,6 +224,25 @@ const DEFAULT_VALUES = {
       projectileScoreChange: 0,
       hp: 0,
       collect: true,
+    },
+  },
+  enemy2:{
+    enemy2: {
+      imageUrl: "images/interactable/pyramid.png",
+      width: 75,
+      height: 75,
+      hitWidth: 75,
+      hitHeight: 75,
+      speedX: 0,
+      speedY: 0,
+      minY: 0,
+      maxY: groundY - 75,
+      contactHealthChange: -30,
+      contactScoreChange: 0,
+      projectileHealthChange: 0,
+      projectileScoreChange: 50,
+      hp: 1,
+      collect: false,
     },
   },
   platform: {
